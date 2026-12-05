@@ -1,7 +1,7 @@
 <link rel="stylesheet" type="text/css" href="css/aveps.css">
 ![Полезные ссылки.](https://myoctocat.com/assets/images/base-octocat.svg)
 <h1>Привет на  `Aveps-сайте`</h1>
-`(C) Aveps - 2025`
+`(C) Aveps - 2026`
 <p>Полезные ссылки:</p>
 
 **Как использовать разметку:**
